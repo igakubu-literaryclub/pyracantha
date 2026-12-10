@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name = "viewport" content = "width = device-width, initial-scale=1, user-scalable=yes">
+<title>指輪 - 宮崎大学医学部文芸部</title>
+<link href="../css/reset.css" rel="stylesheet" type="text/css">
+<link href="../css/style.css" rel="stylesheet" type="text/css">
+<link href="https://use.fontawesome.com/releases/v5.9.0/css/all.css" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16x16.png">
+<link rel="manifest" href="../img/site.webmanifest">
+<link rel="mask-icon" href="../img/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+<!--jQuery 読込-->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+	//<!--スマホ用メニュー-->
+		$(function(){
+			$(".menubtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.left').addClass('active');
+				}else{
+					$('.left').removeClass('active');
+				}
+			});
+		});
+		$(function(){
+			$(".mokujibtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.novel-menu').addClass('active');
+				}else{
+					$('.novel-menu').removeClass('active');
+				}
+			});
+		});
+
+		<!-- スムーススクロール -->
+  		$(function(){
+  			var width =  $(window).width();
+  			$('a[href*="#"]').click(function() {
+  				var speed = 400;
+  				var href= $(this).attr("href");
+  				var target = $(href == "#" || href == "" ? 'html' : href);
+  				var position = target.offset().top;
+  				$('body,html').animate({scrollTop:position}, speed, 'swing');
+  				return false;
+  			});
+  		});
+</script><!-- スムーススクロールここまで -->
+</head>
+
+<body>
+
+	<div class="wrapper flex">
+		<div class="menubtn">
+			<p>メニュー</p>
+		</div>
+		<div class="left">
+			<!--ヘッダー　サイト名-->
+			<header>
+				<a href="../index.html"><h1>宮崎大学<br>医学部<br>文芸部</h1></a>
+			</header><!--ヘッダー　サイト名ここまで-->
+
+			<!--メニュー-->
+			<nav>
+				<ul class="menu">
+					<li><a href="../index.html">Top</a></li>
+					<li>
+						ときわさんざし
+						<ul>
+							<li class="bushi-title"><a href="../01st.html">創刊号<span class="year"> (2012)</span></a></li>
+							<li class="bushi-title"><a href="../02nd.html">第二号<span class="year"> (2013)</span></a></li>
+							<li class="bushi-title"><a href="../03rd.html">第三号<span class="year"> (2014)</span></a></li>
+							<li class="bushi-title"><a href="../04th.html">第四号<span class="year"> (2015)</span></a></li>
+							<li class="bushi-title"><a href="../05th.html">第五号<span class="year"> (2016)</span></a></li>
+							<li class="bushi-title"><a href="../06th.html">第六号<span class="year"> (2017)</span></a></li>
+							<li class="bushi-title"><a href="../07th.html">第七号<span class="year"> (2018)</span></a></li>
+							<li class="bushi-title"><a href="../08th.html">第八号<span class="year"> (2019)</span></a></li>
+							<li class="bushi-title"><a href="../09th.html">第九号<span class="year"> (2021)</span></a></li>
+							<li class="bushi-title"><a href="../10th.html">第十号<span class="year"> (2022)</span></a></li>
+							<li class="bushi-title"><a href="../11th.html">第十一号<span class="year"> (2023)</span></a></li>
+							<li class="bushi-title"><a href="../12th.html">第十二号<span class="year"> (2024)</span></a></li>
+							<li class="bushi-title"><a href="../13th.html">第十三号<span class="year"> (2025)</span></a></li>
+							<li class="bushi-title"><a href="../14th.html">第十四号<span class="year"> (2026)</span></a></li>
+						</ul>
+					</li>
+					<li><a href="../author.html">著者別一覧</a></li>
+				</ul>
+			</nav>
+
+			<!--フッター　クレジット-->
+			<footer>
+				<small>&copy; 2021 宮崎大学医学部文芸部<br>Design by <a href="https://utsusemi.hiroec.com/" target="_blank">Utsusemi</a>.</small>
+			</footer><!--フッター　クレジットここまで-->
+		</div><!--left-->
+
+		<!--コンテンツ-->
+		<main class="novel">
+
+			<!--カテゴリーごとのメニュー-->
+			<div class="mokujibtn">
+				<p>掲載<br>作品</p>
+			</div>
+			<div class="novel-menu">
+				<dl>
+					<a href= "01.html" ><dt>文頭五十音順縛り「朝昼夜」</dt></a>
+					<a href= "02.html" ><dt>怪獣</dt></a>
+					<a href= "03.html" ><dt>指輪</dt></a>
+					<a href= "04.html" ><dt>読書</dt></a>
+					<a href= "05.html" ><dt>アクロマ・イロハ　クオリアの余白</dt></a>
+					<a href= "06.html" ><dt>茶道部</dt></a>
+					<a href= "07.html" ><dt>さどーぶ。の幕間。</dt></a>
+				</dl>
+			</div><!--カテゴリーごとのメニューここまで-->
+
+			<h2>第十四号 (2026)</h2><!--大見出し-->
+
+			<!--グループ１-->
+			<section class="novelpage">
+					<nehan-player writing-mode="vertical-rl" width="responsive" height="500" font-size="16" layout="1x1" theme="../css/white.css">
+						<span slot="title">指輪</span>
+						<span slot="sub-title"> - 名不足</span>
+						<div slot="content">
+<h2>指輪</h2>
+<h4>　　　　　　　　　　　　　　　　　　　　　　名不足</h4>
+<p>
+「おかえりー。早かったね」<br>
+「……二コマ目で終わりだったのよ」<br>
+「ふーん。あ、洗い物片付けておいたからね」<br>
+　早々に大学が終わって、一人暮らしの家にようよう帰ってきた私を何食わぬ顔で迎えたそいつは、さほど広くもないリビングの真ん中を占領しているソファに寝転びながら、テレビで何やらゲームをしていた。<br>
+　私はとりあえず、荷物を下ろして上着をソファの背もたれに放る。何を言ってやるかと私が睨んでいると、そいつはこちらに目もくれず、<br>
+「くうちゃん、相も変わらずスペアキーを鍵のかかっていないポストに入れるのは不用心だと思うんだ。色々と心配だよ。俺に似て、顔は良いんだからさ。自覚ある？」<br>
+「そんなことより、弟だからって姉の家に突然やってきて、あまつさえ勝手に侵入するのは非常識だって自覚を持ってほしいわ、あんたには」<br>
+　そもそも、順番から言えば弟が姉に似ているのではないだろうか。というか、二人とも親に似ているのだ。<br>
+　<br>
+　三年前、大学入学と同時に故郷を離れて一人暮らしを始めた私と対照的に、弟は工業高校に入って、この春に地元の企業に就職した。元々機械が好きで、私がパソコンを買い替えた時には私の家まで来て、呪文のようなことを呟きながら設定を済ませてくれた。<br>
+　弟の「顔が良い」というのもあながち自惚れでもなくて、姉の目から見ても整った顔立ちをしている。家では緩んでばかりだけど、弟の切れ長の目は、ふとした時にどきりとするような鋭さがある。<br>
+　<br>
+「くうちゃん、お昼はもう食べた？」<br>
+「まだだってば。お腹空いてんのよ、私は」<br>
+　ははは、と笑いながら弟はテレビを消し、<br>
+「弁当を買ってきたんだ。ほら、いつものやつ」<br>
+　そう言って、いつものようにふにゃりと笑った。<br>
+　<br>
+　地元を離れたと言っても、電車で二時間くらいの距離で、弟はたまに、地元よりも栄えた私のところに遊びに来る。その度に、実家近くのお惣菜屋さんの弁当をお土産に持ってくるのだ。甘辛のそぼろと里芋の煮っころがしが、私のお気に入り。<br>
+「それで、突然来たのはどういうつもりなのよ」<br>
+「いやあ、ちょっと用事があってさ」<br>
+　弟は、せっせと<ruby>鰆<rp>(</rp><rt>さわら</rt><rp>)</rp></ruby>をほぐしながらこちらに顔もむけず、はぐらかすように答える。<br>
+「ふうん……」<br>
+　まあ、弟が何の前触れもなくやってくるのは珍しいことではない。何か街に用事があるのだろうか。<br>
+　そう思っていると、弟がちらとこちらを見て、<br>
+「……くうちゃんは、最近どうなの？」<br>
+「どうって……特に変わったことはないけど」<br>
+「その……就職とか、どうすんのかなってさ」<br>
+　弟の言葉を聞いて、なるほど、と私は納得する。<br>
+「お父さん達に、聞いて来いって言われたのね？」<br>
+「う、うーん、そういう訳でも、ないんだけど」<br>
+「そうね……」<br>
+　と、私は<ruby>逡巡<rp>(</rp><rt>しゅんじゅん</rt><rp>)</rp></ruby>する。<br>
+　実際の所、特に決まってはいないのだ。一応、就職の為の準備を進めてはいるけど、数年後の自分が実際に何をしているのか、私にはいまいち想像もつかない。<br>
+「まあ、なるようになるんじゃない？」<br>
+「まあ、それもそうだよな」<br>
+　あっさりと頷いた弟は、これで良かったのだろうかと首を傾げる私を見て、何故か恥ずかしそうに、赤くて酸っぱい漬物を最後の一口に放り込んだ。<br>
+　<br>
+「それじゃ」<br>
+　と、不意に弟が荷物を持って立ち上がる。<br>
+「もう行くの？」<br>
+　相変わらず、弟は突然に現れては消えるらしい。<br>
+「うーん。ずっといる訳にもいかないしね」<br>
+「まあ、それもそうね」<br>
+　弟はどこか、別の人と話しているかのように、心ここにあらずといった感じだ。何かあるのだろうか？<br>
+「ねえ、何かあるの？」<br>
+　私がそう訊ねると、弟は一瞬びっくりしたようにこちらの顔を見て、そのまま笑い出した。<br>
+「あっはははは。くうちゃんがそう言うならそうなんだ。あっはははは」<br>
+　不意に機嫌良さげに笑い出した弟に、流石の私も困惑する。<br>
+「何よ。何か隠し事でもあるの？」<br>
+「あっはっは」<br>
+　どこか陽気なまま、上着を羽織った弟が振り向く。<br>
+「俺、結婚するんだ」<br>
+　そう言って、弟はどこからか小さな銀色に光る指輪を取り出して目の前にかざす。<br>
+「……はあ？」<br>
+　私が面食らっていると、弟はすっきりしたような顔で頭をかきむしる。<br>
+「あーあ。ようやく言えた。何だろうな、くうちゃんには言い辛くってさ。いやー、父さんと母さんにはさらっと言えたのになあ。流石に直接言った方が良いかなって来てみたけど、来た途端ビビっちゃってさあ」<br>
+「いや、あんた……」<br>
+「次に実家に帰る時は教えてよ。紹介するからさ。あ、式は挙げないつもり。今は、色々と忙しいからさ」<br>
+　弟は一息に話し切って、ふにゃりと、いつもの弟の顔で笑った。<br>
+　まだ上手く呑み込めていない私をよそに、弟は清々しそうに、<br>
+「じゃあ」<br>
+　と軽く手を振る。<br>
+　う、うん、と小さく手を上げる私の目の前で、ばたん、とドアが閉まった。
+</p>
+						</div>
+					</nehan-player>
+					<script src="https://cdn.jsdelivr.net/npm/nehan-player/dist/nehan-player.min.js"></script>
+					<script>
+						NehanPlayer.initialize({
+							cssFiles: ["../css/nehan.css"]
+						});
+					</script>
+
+			</section><!--グループ１ここまで-->
+
+		</main><!--コンテンツここまで-->
+
+	</div><!--wrapper-->
+
+</body>
+</html>

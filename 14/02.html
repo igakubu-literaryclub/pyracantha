@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name = "viewport" content = "width = device-width, initial-scale=1, user-scalable=yes">
+<title>怪獣 - 宮崎大学医学部文芸部</title>
+<link href="../css/reset.css" rel="stylesheet" type="text/css">
+<link href="../css/style.css" rel="stylesheet" type="text/css">
+<link href="https://use.fontawesome.com/releases/v5.9.0/css/all.css" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16x16.png">
+<link rel="manifest" href="../img/site.webmanifest">
+<link rel="mask-icon" href="../img/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+<!--jQuery 読込-->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+	//<!--スマホ用メニュー-->
+		$(function(){
+			$(".menubtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.left').addClass('active');
+				}else{
+					$('.left').removeClass('active');
+				}
+			});
+		});
+		$(function(){
+			$(".mokujibtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.novel-menu').addClass('active');
+				}else{
+					$('.novel-menu').removeClass('active');
+				}
+			});
+		});
+
+		<!-- スムーススクロール -->
+  		$(function(){
+  			var width =  $(window).width();
+  			$('a[href*="#"]').click(function() {
+  				var speed = 400;
+  				var href= $(this).attr("href");
+  				var target = $(href == "#" || href == "" ? 'html' : href);
+  				var position = target.offset().top;
+  				$('body,html').animate({scrollTop:position}, speed, 'swing');
+  				return false;
+  			});
+  		});
+</script><!-- スムーススクロールここまで -->
+</head>
+
+<body>
+
+	<div class="wrapper flex">
+		<div class="menubtn">
+			<p>メニュー</p>
+		</div>
+		<div class="left">
+			<!--ヘッダー　サイト名-->
+			<header>
+				<a href="../index.html"><h1>宮崎大学<br>医学部<br>文芸部</h1></a>
+			</header><!--ヘッダー　サイト名ここまで-->
+
+			<!--メニュー-->
+			<nav>
+				<ul class="menu">
+					<li><a href="../index.html">Top</a></li>
+					<li>
+						ときわさんざし
+						<ul>
+							<li class="bushi-title"><a href="../01st.html">創刊号<span class="year"> (2012)</span></a></li>
+							<li class="bushi-title"><a href="../02nd.html">第二号<span class="year"> (2013)</span></a></li>
+							<li class="bushi-title"><a href="../03rd.html">第三号<span class="year"> (2014)</span></a></li>
+							<li class="bushi-title"><a href="../04th.html">第四号<span class="year"> (2015)</span></a></li>
+							<li class="bushi-title"><a href="../05th.html">第五号<span class="year"> (2016)</span></a></li>
+							<li class="bushi-title"><a href="../06th.html">第六号<span class="year"> (2017)</span></a></li>
+							<li class="bushi-title"><a href="../07th.html">第七号<span class="year"> (2018)</span></a></li>
+							<li class="bushi-title"><a href="../08th.html">第八号<span class="year"> (2019)</span></a></li>
+							<li class="bushi-title"><a href="../09th.html">第九号<span class="year"> (2021)</span></a></li>
+							<li class="bushi-title"><a href="../10th.html">第十号<span class="year"> (2022)</span></a></li>
+							<li class="bushi-title"><a href="../11th.html">第十一号<span class="year"> (2023)</span></a></li>
+							<li class="bushi-title"><a href="../12th.html">第十二号<span class="year"> (2024)</span></a></li>
+							<li class="bushi-title"><a href="../13th.html">第十三号<span class="year"> (2025)</span></a></li>
+							<li class="bushi-title"><a href="../14th.html">第十四号<span class="year"> (2026)</span></a></li>
+						</ul>
+					</li>
+					<li><a href="../author.html">著者別一覧</a></li>
+				</ul>
+			</nav>
+
+			<!--フッター　クレジット-->
+			<footer>
+				<small>&copy; 2021 宮崎大学医学部文芸部<br>Design by <a href="https://utsusemi.hiroec.com/" target="_blank">Utsusemi</a>.</small>
+			</footer><!--フッター　クレジットここまで-->
+		</div><!--left-->
+
+		<!--コンテンツ-->
+		<main class="novel">
+
+			<!--カテゴリーごとのメニュー-->
+			<div class="mokujibtn">
+				<p>掲載<br>作品</p>
+			</div>
+			<div class="novel-menu">
+				<dl>
+					<a href= "01.html" ><dt>文頭五十音順縛り「朝昼夜」</dt></a>
+					<a href= "02.html" ><dt>怪獣</dt></a>
+					<a href= "03.html" ><dt>指輪</dt></a>
+					<a href= "04.html" ><dt>読書</dt></a>
+					<a href= "05.html" ><dt>アクロマ・イロハ　クオリアの余白</dt></a>
+					<a href= "06.html" ><dt>茶道部</dt></a>
+					<a href= "07.html" ><dt>さどーぶ。の幕間。</dt></a>
+				</dl>
+			</div><!--カテゴリーごとのメニューここまで-->
+
+			<h2>第十四号 (2026)</h2><!--大見出し-->
+
+			<!--グループ１-->
+			<section class="novelpage">
+					<nehan-player writing-mode="vertical-rl" width="responsive" height="500" font-size="16" layout="1x1" theme="../css/white.css">
+						<span slot="title">怪獣</span>
+						<span slot="sub-title"> - 仙人掌</span>
+						<div slot="content">
+<h2>怪獣</h2>
+<h4>　　　　　　　　　　　　　　　　　　　　　　仙人掌</h4>
+<p>
+　太郎は週明けにその怪獣の制作に取り掛かった。発泡剤の在庫が足りずにスケジュールが二日遅れたが、一度材料が揃ってしまえば、あとは手慣れた作業を繰り返すだけだった。<br>
+　太郎は作業台に乗せた暗緑色の頭部を横に倒した。ウレタンフォームの上から何度も塗料を吹き付けた怪獣の頭は、すでに相当な大きさになっていた。人間が被るには少々重すぎるが、怪獣なのだから仕方のないことだ。<br>
+　太郎は段ボールから目玉を取り出した。透明な樹脂でできた目玉だ。左右の位置を測り、型紙を当て、落ちくぼんだ眼窩に目玉をはめ込んでいく。右側の穴がやや小さかったので、彫刻刀で少し削った。削り屑が太郎の膝に舞う。<br>
+「なあ」<br>
+　と怪獣が言った。<br>
+「何だ」<br>
+「昼飯、何食うんだ」<br>
+「弁当」<br>
+「何弁当だよ」<br>
+　太郎は黙って机の奥を指さした。<br>
+「鮭かい。つまんねえの。俺ァ、鮭は嫌いだね。見るだけで塩っ辛くてさあ、しようがねえよ」<br>
+　太郎は返事をせず、目玉の縁に接着剤を塗った。<br>
+「お前、毎日それ食ってんの？」<br>
+「だいたいは」<br>
+「鮭がそんなに美味いかよ。飽きねえの」<br>
+「別に」<br>
+「ふん。俺には鮭食わせんなよ」<br>
+　太郎は目玉を指で押さえた。接着剤が白くはみ出ていたので、布を使って慎重にふき取った。怪獣は、しばらく何か言いたそうにしていたが、結局何も言わなかった。<br>
+　工房の奥では、ミシンが動き続けていた。換気扇が回り、窓の外をトラックが通って作業台が少し揺れた。太郎は頭部を台の端へ押しやり、次の部品を取り出した。<br>
+<br>
+　太郎の勤める工房では、作りかけのものがよく喋った。<br>
+　怪獣に限ったことではない。遊園地のマスコットでも、特撮映画に登場するキャラクターのスーツでも、顔ができると、たいてい何かしらの言葉を発するようになった。<br>
+　最初のうちは職人たちも面白がっていたらしい。まだ鼻しかない顔がいびきをかき始めたとか、尻尾を取り付けた途端に文句を言いだしたとか、そういう話を太郎はよく聞かされた。<br>
+　入社したばかりのころ、太郎は先輩に一度だけ尋ねてみたことがある。<br>
+「これって、どういうことなんですかね」<br>
+　先輩は、塗料の缶を振りながら。<br>
+「なんなんだろうな」<br>
+　と答えた。<br>
+　それで話は終わった。喋るものは喋るし、喋らないものは喋らない──ここではそういうことになっていたらしかった。太郎はそれ以来、あまりものを尋ねなくなった。<br>
+　<br>
+　目の取り付けが終わったので、太郎は頭部を棚に置いた。<br>
+「おい」<br>
+　と頭が言った。「ここ、寒いな」<br>
+「そうか」<br>
+「そうか、じゃねえよ。どうにかならねえの」<br>
+　太郎は棚の位置を少しずらした。壁から離すと、窓からの光で頭部の右半分が明るくなった。<br>
+「どう」<br>
+「変わんねえよ」<br>
+「そうかい」<br>
+　太郎はそれ以上相手にしなかった。<br>
+　昼休みになり、「棚なんか動かしてねえで冷房消せよ」という声を無視して太郎は弁当を食べた。冷えた白米が鮭の塩辛さを強めていた。休憩室の天井にかけられたテレビでは、昼のニュースをやっていた。誰かが天気図を見て何か言い、他の誰かが笑った。<br>
+　午後から、太郎は怪獣の胴体を作った。<br>
+<br>
+　耳を取り付けたのは、その三日後だった。<br>
+　怪獣の耳は左右でデザインが異なる。片方は短く、もう片方は後ろに反り返っていた。太郎はデザイン画の通りに切り出し、表面を軽く削って形を整えた。続いて接着剤を塗り、位置を合わせてクランプで固定する。<br>
+「なあ」<br>
+　と怪獣が言った。<br>
+「最近、なんだかものがよく見えねえんだよ」<br>
+　太郎はクランプを締める手を止めて怪獣を見た。<br>
+「見えない？」<br>
+「おうよ。なんか、全体的に曇ってるんだよな」<br>
+　太郎は怪獣をじっと見ていた。やがてクランプを締めなおし、はみ出した接着剤を拭いながら<br>
+「眼鏡でもかけたらどうだ」<br>
+　と言った。<br>
+「馬鹿言え。どこで買うんだよ、こんなデカい顔に似合う眼鏡なんて」<br>
+　怪獣はぶつくさ文句を言った。彼の視界は曇っていたので、太郎が何か言おうとして、思いとどまるように口元に手をやったのに気が付かなかった。<br>
+<br>
+　翌日、太郎は怪獣の爪を塗装していた。小さな筆を使い、一本ずつ黒い塗料を塗っていく。手袋に熱が籠って、太郎は何度も指を曲げたり伸ばしたりした。<br>
+「なあ、太郎」<br>
+　と怪獣が言った。<br>
+「何だ」<br>
+「機械、止まってんのか？」<br>
+　太郎は顔を上げた。<br>
+「いや。動いてるよ」<br>
+「そうか？」<br>
+「そうだよ」<br>
+　怪獣はしばらく黙っていた。<br>
+「変だな。さっきから、何にも聞こえねえんだよ」<br>
+　太郎は筆先についた塗料を瓶の縁で落とした。<br>
+「耳のせいじゃないか」<br>
+「俺の耳が悪いっての？」<br>
+「知らないよ」<br>
+「失礼な野郎だな。お前がこの耳を取り付けたんだろ。耳なんか無くたって、ちゃんと聞こえてんのによォ」<br>
+　怪獣はまだ何か言っていたが、太郎は爪の塗装に戻った。ミシンの音が途切れ、工房の奥から職人の笑い声が聞こえた。<br>
+　怪獣はそれきり黙っていた。<br>
+<br>
+　完成検査の三日前になって、太郎は口の取り付けに入った。<br>
+　太郎は引き戸の中から口を取り出した。むき出しになった赤黒い歯茎から、褪せた黄色の歯が一列に並んでいる。上顎と下顎は別々に作られていて、根本のところが<ruby>蝶番<rp>(</rp><rt>ちょうつがい</rt><rp>)</rp></ruby>でつながっていた。<br>
+　太郎は頭部を固定し、口の位置を合わせた。左右のずれを治し、接着面を押さえながら、金具を締める。顎を動かしてみると、それは滑らかに上下し、開いたり閉じたりした。<br>
+　怪獣は、何も言わなかった。<br>
+「よし」<br>
+　と太郎は言った。<br>
+　頭部を胴体に取り付け、首の接合部を固定した。角の塗装を確認し、背中の突起の根元を指の腹を使って押した。細部を点検し、爪の塗り残しを見つけて筆で書き足した。<br>
+　ねじの締め忘れがないか確かめた後で、彼は再び<br>
+「よし」<br>
+　と言った。<br>
+　怪獣は黙っていた。<br>
+<br>
+　週が明けて、責任者がチェックシートを持ってきた。彼は怪獣の周囲を歩き回りながら、角の固定や爪の強度、首の可動域、ファスナーの位置といった項目をひとつずつ確認し、最後にゆっくり頭部を持ち上げた。<br>
+「いいんじゃないかな」<br>
+　と責任者は言った。<br>
+「はい」<br>
+　と太郎が言った。<br>
+「名前とかあるの？」<br>
+「さあ。デザイン画に、怪獣Ｃとありますが」<br>
+「そりゃあ君、ちょっと可哀想だよ」<br>
+　責任者はそう言って笑った。太郎はチェックシートを受け取り、指定の欄に捺印した。<br>
+　怪獣は何も言わなかった。赤く塗られた口を開いて、歯を見せていた。<br>
+　工房の奥で別の職人が何かを落として、鈍い金属音が響いた。責任者が出ていくのを見届けてから、太郎は工具を片付けた。<br>
+<br>
+　出荷の日が来て、怪獣は梱包された。<br>
+　太郎は怪獣の頭部を保護材で包み、胴体と手足を分け、段ボール箱に収めた。箱には納品先と管理番号が印刷されたラベルが貼られた。<br>
+　配送業者が箱を台車に載せた。<br>
+「重いですね、これ」<br>
+「怪獣ですから」<br>
+　太郎が言うと、配送業者は少し笑った。箱はそのままトラックに積み込まれ、工房を出ていった。<br>
+　太郎は伝票の控えをファイルに挟みこみ、所定の場所まで持って行った。その日の午後から、別の仕事が入っていた。<br>
+<br>
+　それから半年ほどが経った。<br>
+　太郎は日曜日に、郊外のショッピングモールへ出かけた。特に買いたいものがあったわけではなかったが、かといって家にいてもすることがなかったのだ。食料品を買い、書店を覗き、フードコートの周りをうろついてから、衣料品店で三足セットの靴下と下着を買った。<br>
+　大きな吹き抜けの空間をエスカレーターで下っていると、一階から子どもたちの歓声が聞こえてきた。どうやら、広場ではヒーローショーをやっているようだった。子どもたちは色とりどりの風船を手にしており、吹き抜けの手すりには、水色やら桃色やらの垂れ幕が飾られていた。太郎は帰る前に、少しだけ見ていくことにした。<br>
+　ステージの上では、赤色のヒーローが怪獣と戦っていた。怪獣は大きな角を振り回し、腕を広げて威嚇している。スタッフの女性がヒーローを応援するよう呼びかけ、子どもたちはそれに応えてヒーローの名を叫んだ。<br>
+　太郎は人混みの後ろに立った。<br>
+　その怪獣は、太郎の作ったものだった。<br>
+　四本の角、左右で形の違う耳、背中に一列に並んだ突起。見間違えるはずがなかった。角の付け根に残る、わずかな塗装のむらのことまで太郎は覚えていた。<br>
+　子どもたちの歓声を受けて、ヒーローが一気に優勢に立っていた。怪獣はヒーローに殴られ、派手な音を立てて倒れた。子供たちが笑った。<br>
+　やがて怪獣は立ち上がった。ヒーローが構える。<br>
+　怪獣は腕を広げ、ステージの端までよろよろと後ずさった。それから観客の方を向き、口を大きく開いた。<br>
+　目が合った、と太郎は思った。アクリル樹脂でできた怪獣の左目が、太郎を見ていた。<br>
+　怪獣の咆哮が広場に響き渡った。潰れたような叫び声が、太郎の耳元で何度も反響した。<br>
+　怪獣は拳を振り上げ、ヒーローに向かって突進した。<br>
+　太郎はしばらくそれを見ていた。ヒーローが怪獣の顔を殴り、その拍子に赤黒い歯茎がむき出しになった。太郎は、あの口を取り付けた日、自分が二度、誰に聞かせるでもなく「よし」と呟いたことを思い出した。<br>
+　怪獣は倒れ、起き上がり、また倒れた。ヒーローは必殺技の構えを取った。怪獣は両腕を広げ、最後の抵抗を見せた。<br>
+　太郎は人混みを抜け、駐車場へと向かった。買った食料品の袋が、歩くたびに膝に当たった。<br>
+　駐車場は広く、黄ばんだ蛍光灯が等間隔に並んでいた。彼が尻ポケットから車のキーを取り出したとき、後ろのほうで自動ドアが開き、弾けるような歓声が聞こえてきた。<br>
+　太郎はそっと車に乗り込んだ。<br>
+　エンジンをかけると、ラジオがついた。知らない歌が流れていた。太郎は音量を下げ、駐車券をダッシュボードから取り出した。助手席に置いた食料品の袋が傾いているのに気がつき、きれいに立て直した。<br>
+　食料品の袋の口から鮭弁当が覗いていた。太郎は、鮭弁当をじっと見た。プラスチックの蓋に光が反射して、白く光っていた。
+</p>
+						</div>
+					</nehan-player>
+					<script src="https://cdn.jsdelivr.net/npm/nehan-player/dist/nehan-player.min.js"></script>
+					<script>
+						NehanPlayer.initialize({
+							cssFiles: ["../css/nehan.css"]
+						});
+					</script>
+
+			</section><!--グループ１ここまで-->
+
+		</main><!--コンテンツここまで-->
+
+	</div><!--wrapper-->
+
+</body>
+</html>

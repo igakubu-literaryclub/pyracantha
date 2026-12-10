@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name = "viewport" content = "width = device-width, initial-scale=1, user-scalable=yes">
+<title>アクロマ・イロハ　クオリアの余白 - 宮崎大学医学部文芸部</title>
+<link href="../css/reset.css" rel="stylesheet" type="text/css">
+<link href="../css/style.css" rel="stylesheet" type="text/css">
+<link href="https://use.fontawesome.com/releases/v5.9.0/css/all.css" rel="stylesheet">
+<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16x16.png">
+<link rel="manifest" href="../img/site.webmanifest">
+<link rel="mask-icon" href="../img/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+<!--jQuery 読込-->
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+	//<!--スマホ用メニュー-->
+		$(function(){
+			$(".menubtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.left').addClass('active');
+				}else{
+					$('.left').removeClass('active');
+				}
+			});
+		});
+		$(function(){
+			$(".mokujibtn").on("click", function(){
+				$(this).toggleClass('active');
+
+				if($(this).hasClass('active')){
+					$('.novel-menu').addClass('active');
+				}else{
+					$('.novel-menu').removeClass('active');
+				}
+			});
+		});
+
+		<!-- スムーススクロール -->
+  		$(function(){
+  			var width =  $(window).width();
+  			$('a[href*="#"]').click(function() {
+  				var speed = 400;
+  				var href= $(this).attr("href");
+  				var target = $(href == "#" || href == "" ? 'html' : href);
+  				var position = target.offset().top;
+  				$('body,html').animate({scrollTop:position}, speed, 'swing');
+  				return false;
+  			});
+  		});
+</script><!-- スムーススクロールここまで -->
+</head>
+
+<body>
+
+	<div class="wrapper flex">
+		<div class="menubtn">
+			<p>メニュー</p>
+		</div>
+		<div class="left">
+			<!--ヘッダー　サイト名-->
+			<header>
+				<a href="../index.html"><h1>宮崎大学<br>医学部<br>文芸部</h1></a>
+			</header><!--ヘッダー　サイト名ここまで-->
+
+			<!--メニュー-->
+			<nav>
+				<ul class="menu">
+					<li><a href="../index.html">Top</a></li>
+					<li>
+						ときわさんざし
+						<ul>
+							<li class="bushi-title"><a href="../01st.html">創刊号<span class="year"> (2012)</span></a></li>
+							<li class="bushi-title"><a href="../02nd.html">第二号<span class="year"> (2013)</span></a></li>
+							<li class="bushi-title"><a href="../03rd.html">第三号<span class="year"> (2014)</span></a></li>
+							<li class="bushi-title"><a href="../04th.html">第四号<span class="year"> (2015)</span></a></li>
+							<li class="bushi-title"><a href="../05th.html">第五号<span class="year"> (2016)</span></a></li>
+							<li class="bushi-title"><a href="../06th.html">第六号<span class="year"> (2017)</span></a></li>
+							<li class="bushi-title"><a href="../07th.html">第七号<span class="year"> (2018)</span></a></li>
+							<li class="bushi-title"><a href="../08th.html">第八号<span class="year"> (2019)</span></a></li>
+							<li class="bushi-title"><a href="../09th.html">第九号<span class="year"> (2021)</span></a></li>
+							<li class="bushi-title"><a href="../10th.html">第十号<span class="year"> (2022)</span></a></li>
+							<li class="bushi-title"><a href="../11th.html">第十一号<span class="year"> (2023)</span></a></li>
+							<li class="bushi-title"><a href="../12th.html">第十二号<span class="year"> (2024)</span></a></li>
+							<li class="bushi-title"><a href="../13th.html">第十三号<span class="year"> (2025)</span></a></li>
+							<li class="bushi-title"><a href="../14th.html">第十四号<span class="year"> (2026)</span></a></li>
+						</ul>
+					</li>
+					<li><a href="../author.html">著者別一覧</a></li>
+				</ul>
+			</nav>
+
+			<!--フッター　クレジット-->
+			<footer>
+				<small>&copy; 2021 宮崎大学医学部文芸部<br>Design by <a href="https://utsusemi.hiroec.com/" target="_blank">Utsusemi</a>.</small>
+			</footer><!--フッター　クレジットここまで-->
+		</div><!--left-->
+
+		<!--コンテンツ-->
+		<main class="novel">
+
+			<!--カテゴリーごとのメニュー-->
+			<div class="mokujibtn">
+				<p>掲載<br>作品</p>
+			</div>
+			<div class="novel-menu">
+				<dl>
+					<a href= "01.html" ><dt>文頭五十音順縛り「朝昼夜」</dt></a>
+					<a href= "02.html" ><dt>怪獣</dt></a>
+					<a href= "03.html" ><dt>指輪</dt></a>
+					<a href= "04.html" ><dt>読書</dt></a>
+					<a href= "05.html" ><dt>アクロマ・イロハ　クオリアの余白</dt></a>
+					<a href= "06.html" ><dt>茶道部</dt></a>
+					<a href= "07.html" ><dt>さどーぶ。の幕間。</dt></a>
+				</dl>
+			</div><!--カテゴリーごとのメニューここまで-->
+
+			<h2>第十四号 (2026)</h2><!--大見出し-->
+
+			<!--グループ１-->
+			<section class="novelpage">
+					<nehan-player writing-mode="vertical-rl" width="responsive" height="500" font-size="16" layout="1x1" theme="../css/white.css">
+						<span slot="title">アクロマ・イロハ　クオリアの余白</span>
+						<span slot="sub-title"> - 唐津　定</span>
+						<div slot="content">
+<h2>アクロマ・イロハ　クオリアの余白</h2>
+<h4>　　　　　　　　　　　　　　　　　　　　　唐津　定</h4>
+<p>
+「昨日、世界が終わったらしいんだ」<br>
+　僕の家の前でそう言う彼の目はやけに真剣で、僕はパチパチパチと三度瞬きして、<br>
+「失恋でもした？」<br>
+「鋭いね。まあ、違うんだけど」<br>
+　そう言うと、彼は口をつぐんで困ったように微笑む。僕は、これ以上からかって良いものか分からなくて、<br>
+「なら、どうしたのさ」<br>
+「だから、山に登らないといけない」<br>
+　有無を言わせぬその口調は、「そもそも世界の終わりって何だよ」という僕の言葉を喉に追い返して、僕はこくりと頷いてから、<br>
+「じゃあ、行くか」<br>
+　と答えることしか出来なかった。<br>
+　<br>
+　彼……僕はトモと呼んでいて、本名は<ruby>巴葉<rp>(</rp><rt>ともは</rt><rp>)</rp></ruby>と言うのだけど、トモは絵を描くのが好きだった。写実画というのか、本当に写真と見分けがつかない訳ではなく、それは確かに絵ではあるのだけど、それでもそれは見たものそのままを描いたとしか言いようのない不思議な現実味のある絵だった。<br>
+　「彼は明暗の使い方が上手いんだ」と、同じクラスの美術部員が教えてくれた。この辺の美術界隈（と言うのか分からないけど）じゃちょっとした有名人だそうで、時折、賞を獲っては学校で表彰されている。「うちの部に入ってくれると嬉しいんだけどね」と言って、彼の上手さを教えてくれた部員は冗談めかして笑っていた。トモは美術部にも入らず、独学で絵を勉強してコンクールに出品しているらしい。<br>
+　<br>
+　僕は多分、学校の中ではトモと仲が良い方だとは思っているけど、実のところ、彼が普段どんな活動をしているのか、僕はよく分かっていない。<br>
+　偶然、高校に入学して初めて声を掛けたのが彼で、それから高校二年生の今まで付き合いがずっと続いている。トモは何というか、ちょっと変わった奴で、集団から一歩二歩下がった場所に居るけど、誰かと一緒に居るのが嫌なわけでもない。他の人達が一緒に居る空気に溶けるように、それを見ているのが好きって感じの奴だった。きっと、トモがそう思えばいつだって、その場をあの不思議な絵にしてしまうことができるんだろう。<br>
+　<br>
+　中学校まで学区が別だったから気付かなかったけど、実は元々、僕とトモはすぐ近所に住んでいたらしい。だから、学校から一緒に帰ることも多くて、それで仲良くなったというのもあると思う。思えば、最初に話した相手がたまたま自分の近所に住んでいたなんて、結構な奇跡だ。<br>
+　トモは、普段はあまり外に出ないのだけど、きっと絵を描くためだろう、休みには時々ちょっとした遠出をする。その時に僕が誘われることがあって、僕も旅行は好きだから、一緒に行くことも多い。<br>
+　僕たちの近所の山は、その時に選ばれることの多い場所だ。森と岩と川と滝と花と、絵を描くのに丁度良いモチーフがあるからかな、なんて思っているけど、実際のところ、彼がこの山を好きだからなだけかもしれない。<br>
+　<br>
+　どうやらトモは既に準備を整えているようで、僕はちょっと待ってて、と言って家の中に引き返した。<br>
+<br>
+　実を言うと、この山は高校生二人が気軽に登るには入り組みすぎている気はするのだけど、道迷いにさえ気を付ければ歩きやすくはあって、前日の雨に道が湿ってはいたけれど、僕らにとっては庭を歩くようなものだった。<br>
+「もう少しで、冬だよね」<br>
+　この山を歩く時、トモは決まって先頭だ。ずっと無口で歩いているんだけど、振り返らず、ペースも変わらず、不意にポンと言葉が投げかけられる。<br>
+　僕は、よいしょと大きな岩を乗り越えて、頷く。<br>
+「寒くなってきたよね。もう冬でもいいかも」<br>
+　周りを見ると、木々がまばらに葉を落として、冬の装いになっている。ざわっ、と風が吹き抜けて、僕は深呼吸をする。肺を、雨上がりの湿った空気が満たす。<br>
+「秋の匂いって、あるよね。落ち葉の匂いなのかな」<br>
+「うん……」と、トモは呟く。「こうやって、葉は落ちる。日は短くなる。生命の力が内に貯えられる。その分、空気は鋭く澄んでまばらになっていくんだ。音も匂いも、肌に触れる空気が冷たくなるほどに、止まっていく。変わらずに、一瞬で変わってしまうものが、ボクのすぐ後ろで一度に起こってしまったのかもしれない。ひょっとしたら、それはそれ以外ではないのかもしれないけれど」<br>
+　トモは寂しげにそう語り、僕は少しびっくりしてしまった。トモがなんだか意味深なことを言うのは珍しくないけれど、独り言のように、こんなに長々と話すのは初めてだった。<br>
+「……ねえ、あのさ」<br>
+　ずっと自問自答するようだったトモの声が変わって、問いかけるように僕へと届く。<br>
+「奇麗な絵って、なんだと思う？」<br>
+　質問としては唐突で、僕は少し面食らって、<br>
+「……僕は絵のことは分からないからさ。トモに講釈はできないよ」<br>
+　そう言うと、トモはごくごく珍しく、くすりと笑う。<br>
+「ボクが知っているのは、遠近法だとか、真っ直ぐに見える輪郭の書き方だとか、そんなものだよ。絵の美しさだのなんだのについては、君と大して変わらない、違いようがないさ。ボクは確かに絵を描くけど、でも、本当のことを言うと、絵が勝手に描かれているだけなんじゃないかと思うんだ。ボクは、ボクも分からない部分が感じ取ったことを、それが何なのかも分からないままに、腕と、目と、心がしっくりくるように筆を動かしているだけで、それはボクにもコントロールできない。完成したものに自分で感動することもあるけれど、それはやっぱり他人事で、どうしてそれが美しいのか、どうやって美しいものに出来たのか、ボクにはさっぱり分からない……。どこか分からない場所に美しさそのものって感じのやつがいて、それがこの世界に顔を出すのにボクの体を使っているだけなんじゃないかなって思うことがあるんだ」<br>
+　トモはいつの間にか立ち止まり、その目はここではないどこかを見ているようで、勝手に言葉が流れ出るように、滔々と話し続けていた。<br>
+　僕らを覆う木にまばらに残る葉っぱの隙間から、ちらちらと光が僕らの上で舞う。気付けば、もう頂上の近くまで辿り着いていた。<br>
+　僕がぼんやりとしているトモの肩を叩くと、トモははっと気付いたように僕を見て、改めて頂上までの最後の道である石段を登り始めた。僕はその後について、濡れた落ち葉の積もっている石段を、滑らないように気を付けながら踏みしめる。<br>
+「……少し前に、美術部の人がトモの絵は光の使い方が上手なんだと言っていた。明暗が良いのだって。確かにそれは正しいんだと思う。でも……」<br>
+　そこで、僕は言葉を止める。わずかに、僕が知ったようなことを言ってよいものか、という気持ちが湧く。しかし、そんな気持ちもすぐに消えた。なんだかんだで、僕はそれなりの数のトモの絵を、場合によってはそれが描かれるすぐ隣で見てきたのだ。<br>
+「でも……絵の話に限ったなら、トモの絵は、現実みたいだけど、現実でない、写真ではないからこその、絵の美しさがあると思うんだ。僕らの知る現実と、その絵の中にある世界の差異こそが、美しくて。そこには、この現実の中には存在しない何かが、ある。だけど、その違いそのものは、この世界には無いものだからこそ、誰も気付きようも、分かりようが無いのかも」<br>
+「…………」<br>
+「それなら……もし、誰にも分からない違いこそが美しいのだとしたら、何が美しいのかなんて、誰も知らないのかもしれない。本当の美しさの条件なんて誰も分からなくて、美しいらしいものを並べて、それに仮の名前を付けているだけなのかもしれない、よね」<br>
+「……それも、そうだね」<br>
+　トモの返答を聞くに、どうやら僕の答えは質問に対する回答としてはちょっと違ったみたいだけど、それはそれとしてトモは何か一つ満足したみたいだった。<br>
+　<br>
+　間もなく、僕たちは頂上に着いた。入り組んでいた道中からすると驚くほど開けたその場所は、あまり手入れはされていないようだけど、周りは低い柵で囲われて、そこから僕たちの住む町が一望出来た。<br>
+　僕が荷物を下ろして伸びをしていると、トモは柵の手前まで歩き、ぼんやりと町を見ているようだった。僕は何となくそれを眺めていると、トモはゆっくりと両腕を上げ、そこから見えるもの全てを抱くように両腕を広げた。<br>
+　トモは、その格好のまま動かなかった。<br>
+　僕は、しばらくそれを見ていたのだけど、平坦な草むらの上、眼下に広がる町を見下ろして両腕を広げるトモの姿は、遠目に見ると何だか不安になってきて、僕は早足で彼の後ろに近づいて肩を叩く。<br>
+　振り返ったトモは、涙を流していた。<br>
+「…………」<br>
+「トモ……」<br>
+　息をのんで言葉を失っている僕を見て、トモはふっと笑う。そして、何かすっきりしたように、言葉を、紡ぐ。<br>
+「大丈夫。この世界も、美しいね。<br>
+「何が美しいのか、本当は誰にも分からないのかもしれない。……でも、美しいと感じるだけで、十分なんだろうね。<br>
+「昨日、世界が終わったんだ。雨が降っていた。でも、この世界でも、虹はかかるんだね。<br>
+「ねえ、キミはボクをトモと呼ぶ。それは、ボクたちが友達だからだ。<br>
+「これから、この世界が終わった日から、ボクは、トモになる。キミにとっても、そうあってほしい。ボクは、巴葉ではない。トモだ」<br>
+　何を、思っているのか。トモが、本当の意味で何を伝えたいのか、僕には分かりきることなんてできない。でも、トモが、僕の友達が、何か僕の分からないことで苦しんでいるということは、分かる。<br>
+　僕は、言葉を探して、やっぱり諦める。その代わりに、強く、頷く。<br>
+　トモは、嬉しそうに、悲しそうに、笑う。<br>
+「それじゃあ、行こうか。ボクたちは、山を下りないといけない。そして、この世界の光を探しに行くんだ」
+</p>
+						</div>
+					</nehan-player>
+					<script src="https://cdn.jsdelivr.net/npm/nehan-player/dist/nehan-player.min.js"></script>
+					<script>
+						NehanPlayer.initialize({
+							cssFiles: ["../css/nehan.css"]
+						});
+					</script>
+
+			</section><!--グループ１ここまで-->
+
+		</main><!--コンテンツここまで-->
+
+	</div><!--wrapper-->
+
+</body>
+</html>
