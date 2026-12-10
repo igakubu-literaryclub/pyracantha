@@ -289,8 +289,8 @@ nav .menu > li {
     margin: 0;
     margin-left: 24px;
     padding: 0;
-    /*13を部誌の巻数に変えてください*/
-    height: calc(38px * 13 - 23px);
+    /*1を部誌の巻数に変えてください*/
+    height: calc(38px * 14 - 23px);
     padding-left: 24px;
     border-left: 1px dashed #fff; }
     nav .menu > li ul li {
