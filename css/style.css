@@ -228,8 +228,8 @@ ul.yoko {
       content: "";
       display: block;
       width: 240px;
-      /*13を部誌の巻数に変えてください*/
-      min-height: calc(38px * 13 - 23px + 600px);
+      /*14を部誌の巻数に変えてください*/
+      min-height: calc(38px * 14 - 23px + 600px);
       height: 100vh;
       background: linear-gradient(to bottom, #0d0404, rgba(13, 4, 4, 0) 90vh), url("../img/menu-bg.jpg") no-repeat center bottom;
       background-size: cover;
